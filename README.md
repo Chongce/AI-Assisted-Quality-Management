@@ -1,2 +1,2 @@
-# AI-Assisted-Quality-Database
-The code is used for Monitoring Quality Indicator
+# AI-Assisted-Quality-Management
+This folder contains the AI prompts or Python Codes for managing Quality Indiator for laboratory 
